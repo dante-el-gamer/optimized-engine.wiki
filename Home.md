@@ -1,6 +1,11 @@
+
+IN SPANISH
+
 # 🛠️ Optimized Engin Wiki
 Bienvenido a la wiki oficial de **Optimized Engin** 💛⚙️  
 Aquí encontrarás información sobre instalación, funciones, modding y más.
+
+TODO ESTO ESTA EN CREACION, AUN NO ES FUNCIONAL POR CIERTO
 
 ---
 
