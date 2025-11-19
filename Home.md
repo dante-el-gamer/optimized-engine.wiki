@@ -57,7 +57,9 @@
 | animation name| animation name, the same in each frame of the animation                                                     |
 | frame number  | Frame number, from 1 to any number, I recommend using a maximum of 5, don't go overboard by putting a very large number either    |
 
+---
 
+There are still some things missing, so for now, check out this mini-tutorial from the creator of the base engine: https://www.youtube.com/watch?v=Xeet0FzGfVk
 
 
 
