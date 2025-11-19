@@ -14,14 +14,22 @@
 
 ### _*🎵 Upload/Create a chart*_
 
-1. Open this website: [Funkin’ Song Converter](https://cabalex.github.io/fnf-song-converter) and click the underlined text.
-
+1. Open this website: [Funkin’ Song Converter](https://cabalex.github.io/fnf-song-converter) (The engine uses that type of chart)
 2. If you already converted your chart to `.txt` correctly using the Optimized Engine, import it into a clean list in TurboWarp.  
 **Mini tutorial for beginners:** How to import a text file into a TurboWarp/Scratch list  
 1. Go to the blocks panel and open the “List” category.  
 2. Make the chart list visible.  
 **Another mini tutorial for beginners:** How to make a list visible in TurboWarp  
 1. Go to the list panel and find your chart list. Check the box to make it appear on stage.
+
+
+| Word          | Meaning |
+| ------------- |:-------------------------------------------------------------------------------------------------------------:|
+| CharName      | The character's name; always use the same spelling (copy/paste recommended)                                   |
+| GfName        | The name given to the type or name of gf, always use the same spelling (copying and pasting is recommended).  |
+| animation name| The animation name, identical across all frames                                                               |
+| frame number  | The frame index (1 to any number; recommended max: 5)                                                         |
+
 
 ---
 
@@ -30,33 +38,39 @@
 1. Upload the character sprites and place them properly in the editor.  
 2. Here’s a list to help you understand the naming system:
 
-|Animation name|Numbers|optional|player|
+|Animation name|Numbers|optional|Char|
 |:-----------:|:-------------------------------------------:|:--------:|:------:|
-|Idle          |[CharName]_idle[frame number]                |mandatory|P1 P2 |
-|Idle miss     |[CharName]_idlemiss[frame number]            |optional |P1     |
-|left          |[CharName]_left[frame number]                |mandatory|P1 P2 |
-|left miss     |[CharName]_leftmiss[frame number]            |optional |P1     |
-|left alt      |[CharName]_leftalt[frame number]             |optional |P1 P2 |
-|right         |[CharName]_right[frame number]               |mandatory|P1 P2 |
-|right miss    |[CharName]_rightmiss[frame number]           |optional |P1     |
-|right alt     |[CharName]_rightalt[frame number]            |optional |P1 P2 |
-|up            |[CharName]_up[frame number]                  |mandatory|P1 P2 |
-|up miss       |[CharName]_upmiss[frame number]              |optional |P1     |
-|up alt        |[CharName]_upalt[frame number]               |optional |P1 P2 |
-|down          |[CharName]_down[frame number]                |mandatory|P1 P2 |
-|down miss     |[CharName]_downmiss[frame number]            |optional |P1     |
-|down alt      |[CharName]_downalt[frame number]             |optional |P1 P2 |
-|extras        |[CharName]_[animation name][frame number]    |optional |P1 P2 |
+|Idle          |[CharName]_idle[frame number]                |mandatory|P1 P2    |
+|Idle miss     |[CharName]_idlemiss[frame number]            |optional |P1       |
+|left          |[CharName]_left[frame number]                |mandatory|P1 P2    |
+|left miss     |[CharName]_leftmiss[frame number]            |optional |P1       |
+|left alt      |[CharName]_leftalt[frame number]             |optional |P1 P2    |
+|right         |[CharName]_right[frame number]               |mandatory|P1 P2    | 
+|right miss    |[CharName]_rightmiss[frame number]           |optional |P1       |
+|right alt     |[CharName]_rightalt[frame number]            |optional |P1 P2    |
+|up            |[CharName]_up[frame number]                  |mandatory|P1 P2    |
+|up miss       |[CharName]_upmiss[frame number]              |optional |P1       |
+|up alt        |[CharName]_upalt[frame number]               |optional |P1 P2    |
+|down          |[CharName]_down[frame number]                |mandatory|P1 P2    |
+|down miss     |[CharName]_downmiss[frame number]            |optional |P1       |
+|down alt      |[CharName]_downalt[frame number]             |optional |P1 P2    |
+|Gf beat left  |[GfName]_1-beat[frame number]                |optional |gf       |
+|Gf beat right |[GfName]_1-beat[frame number]                |optional |gf       |
+|Gf up         |[GfName]_up[frame number]                    |optional |gf       |
+|Gf down       |[GfName]_down[frame number]                  |optional |gf       |
+|Gf right      |[GfName]_right[frame number]                 |optional |gf       |
+|Gf left       |[GfName]_left[frame number]                  |optional |gf       |
+|Gf Hay anim   |[GfName]_cheer[frame number]                 |optional |gf       |
 
----
 
  _**Meanings:**_
 
-| Word  | Meaning |
-| ------------- |:-------------:|
-| CharName      | The character's name; always use the same spelling (copy/paste recommended). |
-| animation name| The animation name, identical across all frames. |
-| frame number  | The frame index (1 to any number; recommended max: 5). |
+| Word          | Meaning |
+| ------------- |:-------------------------------------------------------------------------------------------------------------:|
+| CharName      | The character's name; always use the same spelling (copy/paste recommended)                                   |
+| GfName        | The name given to the type or name of gf, always use the same spelling (copying and pasting is recommended).  |
+| animation name| The animation name, identical across all frames                                                               |
+| frame number  | The frame index (1 to any number; recommended max: 5)                                                         |
 
 ---
 
