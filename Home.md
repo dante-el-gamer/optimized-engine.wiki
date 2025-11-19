@@ -15,7 +15,50 @@
 
 * ### **🎵 upload/create a chart**
 
-1. Open this website:  [Funkin´ Song Convert](https://cabalex.github.io/fnf-song-converter) Press the underlined text.
+1. Open this website:  [Funkin´ Song Convert](https://cabalex.github.io/fnf-song-converter) Press the underlined text. <div>
 
-2. If you have already correctly converted your chart to .txt using the optimized engine, import it into a clean list in TurboWarp.
- ## How to import a text file into a turbowarp/scratch list
+2. If you have already correctly converted your chart to .txt using the optimized engine, import it into a clean list in TurboWarp. <div>
+ **Mini tutorial for beginners:** How to import a text file into a turbowarp/scratch list <div>
+ 1. Go to the blocks panel and go to "list". <div>
+ 2. Make the list that your chart has visible. <div>
+   **Another mini tutorial for beginners:** How to make a list visible in [Turbowarp](turbowarp.org) <div>
+   1  Go to the panel and look for your chart list; it will have an unchecked cube. Checking it should make it appear checked (obviously) and the list should appear on the project stage. <div>
+
+---
+
+* ### **🗣️ create/upload a character**
+1. Upload the characters and place them in the ideal location in the editor.
+2. Here's a list, organized as best I could, to help you understand how to do it, but I'll also explain what each thing is below.
+
+|Animation name|Numbers|optional|test|
+|:-------:|:---------------------------------:|:-------:|:-------:|
+|Idle      |[CharName]_idle[frame number]            |mandatory|P1 P2 |
+|right     |[CharName]_right[frame number]           |mandatory|P1 P2 |
+|right miss|[CharName]_rightmiss[frame number]       |optional |P1 |
+|right alt |[CharName]_rightalt[frame number]        |optional |P1 P2 |
+|left      |[CharName]_left[frame number]            |mandatory|P1 P2 |
+|left miss |[CharName]_leftmiss[frame number]        |optional |P1 |
+|left alt  |[CharName]_leftalt[frame number]         |optional |P1 P2 |
+|up        |[CharName]_up[frame number]              |mandatory|P1 P2 |
+|up miss   |[CharName]_upmiss[frame number]          |optional |P1 |
+|up alt    |[CharName]_upalt[frame number]           |optional |P1 P2 |
+|down      |[CharName]_down[frame number]            |mandatory|P1 P2 |
+|down miss |[CharName]_downmiss[frame number]        |optional |P1 |
+|down alt  |[CharName]_downalt[frame number]         |optional |P1 P2 |
+|extras    |[CharName]_[animation name][frame number]|optional |P1 P2 |
+
+
+* meanings:
+
+
+| word  | significado |
+| ------------- |:-------------:|
+| CharName      | el nombre del personaje (siempre usa el mismo, y revisa si este mal escrito, recomiendo copiar y pegar)     |
+| animation name| animation name, the same in each frame of the animation                                                     |
+| frame number  | Frame number, from 1 to any number, I recommend using a maximum of 5, don't go overboard by putting a very large number either    |
+
+
+
+
+
+
