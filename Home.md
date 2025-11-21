@@ -39,7 +39,7 @@
 2. Here’s a list to help you understand the naming system:
 
 |Animation name|Numbers|optional|Char|
-|:-----------:|:-------------------------------------------:|:--------:|:------:|
+|:------------:|:-------------------------------------------:|:-------:|:-------:|
 |Idle          |[CharName]_idle[frame number]                |mandatory|P1 P2    |
 |Idle miss     |[CharName]_idlemiss[frame number]            |optional |P1       |
 |left          |[CharName]_left[frame number]                |mandatory|P1 P2    |
@@ -62,8 +62,7 @@
 |Gf left       |[GfName]_left[frame number]                  |optional |gf       |
 |Gf Hay anim   |[GfName]_cheer[frame number]                 |optional |gf       |
 
-
- _**Meanings:**_
+**Meanings:**
 
 | Word          | Meaning |
 | ------------- |:-------------------------------------------------------------------------------------------------------------:|
@@ -71,6 +70,22 @@
 | GfName        | The name given to the type or name of gf, always use the same spelling (copying and pasting is recommended).  |
 | animation name| The animation name, identical across all frames                                                               |
 | frame number  | The frame index (1 to any number; recommended max: 5)                                                         |
+
+
+3. how to visually center the characters <div>
+_**First, I recommend that you consult the section on how to add music to the menu, and then you should be able to figure out what the background is and its functionality, which is explained in another step**_
+
+To center, search in the blocks of the object ```P1``` for the following set of blocks <div>
+![HowToVisuallyCenterTheCharactersImage1](https://lh3.googleusercontent.com/rd-d/ALs6j_EVhMrBHhefNEwRVSY5Wvnjwp_DrP_b4yQZdxcolAEPTJwqvRVO0_TBuKCLyhuaFmHuK5FU9sBWAhs6m-C393qzAsVOwREqU7jCj3c4Jo9_tdprajYGBQ2i4opiPYs-5q2i7fuoP-q69tyJOhqqEl7HG_j3gCvL_vywhQKu_0zjATQaFPL4qHA1pNsnTAup-RClOkNqq9hg9PUyDqf41_bFdczgEVhpTb4j2YOmL7LrxE1g5nOby6CejwpRnndYLfKCKmJ1RUr-a6uAY6iplgqwNEzqfjDiaumuDDX-WK6FQy0RZtwxkOHBR1zmNCTmIRSOrOhVdhJ6ffrmi_9YdgrUU1hO1ypZPac6ZaFemEaHHtiGuHFPSIOsWsNeqEcJOUHP2soIoVyWyVtYs_mnR9W5V3rZ5GRHxfFZF227r_1i-R050x03FvxKhZJjZVCHmHWQCXAWE-8qLrcQydqFm-YFfsYuHX7M0JYMuAWDAhGEEptIuKtd4uyoS1Dv0BFOya6R-EUBhWTKwrhm538Fn9ma6l4nSPj9gD2Iv9AAJEIyJwkHfr6FhbuekUThkBt3rDdv5fQ0ZJnsK-aqb9uLel1guMYSlmFK5031rWeNnwkJ9xsmH4CwlZTeeOv-srXU1gkMWNXf8Q9-pRDDXfwaQSa3q3RvuzbuXOpHUi_BNFPgY0yFalfQniZrzXVVFqRPtnElwcTDehEwg4jAfR7SWhiXsDPgDYhB5d9i6VzZLhkGM9-PfjvjGROTQ9_c95yOTV3Rv4da3w2gkBTqXep4_FQlLgjfzLrtx-3yZvx_DpCRE3uoKxiiULU6Fv2JrfSDAR-hl-LrQjxM6Q6i_7BYY5s_rclTxZ47akFylN8KSkG_zQHcHv3dhfVR8JOLQbA8zREPDTcPe__5nK1G9gODCXLd7pSk_nBxbKHby8qPvgCB-eQWVoin2PtSXlbOmH8zODvn8gcPw9yNIyubH3EzUiNYjTT72PvTrQ119Ny3l6o6v2gMvSaVHn47GZCNeT2g80k2pUxf=w1920-h931?auditContext=thumbnail&auditContext=prefetch)
+
+How they work:
+
+|      Block    |operation|
+| ------------- |:-------:|
+| ![charposs-block](https://lh3.googleusercontent.com/rd-d/ALs6j_Fufuf4Wq9OmXm1dnJO9gQC_xU9R3e_USj60vkZkSC4dUvZryVdXuRQ4SRe3XIX6xBYrcqbq6A2gHqI_9LbtQVY2HcUyv7V3u_PR6dFh1fIwIipDzFPq5AkI3HeQzP-vnk8T-sPI4rQB-5kuNaE8TZzVZpqAHnvWcq7jDgoiSGFC9AJjOWROSbo9Q3G2WADnMqZwtScMUbpOW1PNJ-Rw4lNsq1pW9M9xDxRp8jCMyU5hAG9t8GmDliVPuGqPCODhQWMbS9-u1WXn4ethHyQepR8AyX9NcQq2bqnuRR6XGuMG70g9PUnmJ7vXDweqtQliRhz5OloJ0STg-84ZKgDNwNQeruOggjvtYLuxJOWMBK3IW1u9rj8GWFWlX8vvO6bWsSvLgxuxs0aA8uLy5V2qb0xR0NHNTdTAFFOXH6JFpHmDD6ji3RMHA5YLrkwCtDQn2ZqYDuwbkv6bieqRSa4dGpnaU4fmdhWK4w9wlhEurFac9tdDOh0zyEAvoRlpfLD2yh6U--t9mIr3n3-kSylZJFopA8a57-Ap3Li_0qzRFQJh2fPIlu1jiuVI5pQYURVTRn01VlbrjZ2FzXrzcXX1adqMVB2gnzTpihXpDof3_T_b1w5XJ0m5zf5p4-Cy2UV5KXq8T1_Oj3UCLOYqWsaf-g3aosoN2BZbBow3LF2JWsdu1UAZ_69HqFwQ2uaG5La1PO8ZB3CIlR8STliJLmKe2uFdeGmmxyRcdZjCgt9T-OnuxclHrN2u9wyObqUKnQgt2naDPzVD8vrb-ge97O0FScAmgCSeZ0ZtvnzjsJs--HAWa0rTtUsGsyJBM7x-TU-mZxLnNOh44qcvfrmC1fpHkodi-w2oaigolp2y7vRC0QRdXVjSEKgeg95tij2vKVpAa0wVOMPvDqa273YWfhbKiuZZr7XMyd-J4bHKU0re6-Rw5kS7Uasw0SjPflNGXm5WZyy2PuL0UFNF7TyXOjdBYJoRmM7ismyjkKBKxZvxCv4p54I3ljtOZ85hdZyS90ons9pjPUf=w1541-h931?auditContext=thumbnail&auditContext=prefetch)   |In the first box you will put the name you previously gave to your character, in the second box you will put the X position and in the third box the Y position of your character and in the fourth box you will put the size of your character, that is NOT the size of the image but the size or rescaling that will be given to your character.|
+| ![charposs-block](https://lh3.googleusercontent.com/rd-d/ALs6j_GYu-3RynmGSMBZk_yzr-TAvLGWIcis34ID3ai6bxBs5yVbTabuxArHqz88rM2ivkV7K5eJhtO_EGufG3FxL4hbQ2EDM1MkoWX-hlII90EomwWrN2L0V8bqXUFPEpjtX99VZmiKOz7PTZ9TFkGlPDuD420Vnn4pUD0l8WWPJ2N50tqE05jOYszaILtMVhL8Sr2ZJwqVq_WhTNs4nRFkkTnMxalfKFTvXFpILaWgXxelVDx5S-ZHX9uvm6TYZ2FjHBrEEf4RYh85ZRFFIxmCe0QgAW5iO-W6tcgyu9odRZYpOMSt01T0dyFTsAasWA-MMZ53jN-F1J8YjJvzyDY_0J4w-UpO_KJluzjPEKf1_gl2jxaeGCAwss1WrBlLIn5MhjLUkt2EK4JM_4TWds-qUXyFaRWyJY6et-GaEUss8rUpbhoZmxroFIRRvv2arkpv4wqUizu7LOruCIPq9JG2ruqLh0iQT-tr8URzWZVyyEyVFvWuycDVaMuXzNxL19wc6jL_veaC9BZ6T5m7HNUHH53Mt7yHWnc_WTCylv2LeemWwLV2JK_gXbtsiBHtqJSO-lWGSDUQb8rvE5wYz_4WIDu4b3YS7DKCuUiADH1s4_laUiuj2UogFijKkf8V_-ekXxVU-rLj4Zp88pdFIhJJ4us3u214xSKPQFAcW8uBo1h6fhrJW_p9HOf-Pf27nm-afKLFZw-oSZZRxJVXQcd5Xjs9s-dOvQKW-MLZRP01izRYWYnJOfuA0OGDm8LPHnGOPdgKZ1uUPAoxG9sZHdqn1ebKkYONlr6ymy65sulPae_YSkkP5Agm-Q6_UScY2fCII2qRxPMmDtS_uyz_w0KvlwYezsurHIgXYaObyktoJZOE_kS2Oxv8wn2D1hKvGWySgJf3qAe67IiZEiWdvpA3LUvgt7B0vPi1_DN71EAHFP_WB1jzYSuBeF3Kvj0T8M2THFPsev3JnhgU-ZCBFU7BbAr1l0A8foEr-D1p2eyKxAJBQJGQU1VW-MdVaFmfRgLECog9AOU0=w1541-h931?auditContext=thumbnail&auditContext=prefetch)|(If your character appears in different scenarios) In the first box, put your character's name (again). In the BG box, put the name of the map where your character doesn't appear where they should. In the X box, put the amount to be added to x or a negative number to subtract from it. In the Y box, put the amount to be added to y or a negative number to subtract from it.|
+
+
 
 ---
 
